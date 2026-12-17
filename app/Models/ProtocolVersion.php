@@ -56,6 +56,8 @@ enum ProtocolVersion: int
     case MINECRAFT_26_1 = 775;
     case MINECRAFT_26_2 = 776;
     case MINECRAFT_26_3 = 777;
+    case MINECRAFT_26_4 = 778;
+    case MINECRAFT_26_4_1 = 779;
     case SNAPSHOT = -1;
 
     public function name(): string
@@ -106,7 +108,7 @@ enum ProtocolVersion: int
             ProtocolVersion::MINECRAFT_1_20 => '1.20 - 1.20.1',
             ProtocolVersion::MINECRAFT_1_20_2 => '1.20.2',
             ProtocolVersion::MINECRAFT_1_20_3 => '1.20.3 - 1.20.4',
-            ProtocolVersion::MINECRAFT_1_20_5 => '1.20.5 - 1.20.6',
+            ProtocolVersion::MINECRAFT_1_20_5 => '1.20.5',
             ProtocolVersion::MINECRAFT_1_21 => '1.21 - 1.21.1',
             ProtocolVersion::MINECRAFT_1_21_2 => '1.21.2 - 1.21.3',
             ProtocolVersion::MINECRAFT_1_21_4 => '1.21.4',
@@ -118,6 +120,8 @@ enum ProtocolVersion: int
             ProtocolVersion::MINECRAFT_26_1 => '26.1',
             ProtocolVersion::MINECRAFT_26_2 => '26.2',
             ProtocolVersion::MINECRAFT_26_3 => '26.3',
+            ProtocolVersion::MINECRAFT_26_4 => '26.4',
+            ProtocolVersion::MINECRAFT_26_4_1 => '26.4.1',
             default => 'snapshot'
         };
     }
